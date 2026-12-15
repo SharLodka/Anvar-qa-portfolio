@@ -33,6 +33,6 @@
 
 ### Контакты
 
-* **Telegram:** [@SharLodka](https://t.me)
+* **Telegram:** [@SharLatan37]
 * **Email:** mr.99anvar@mail.ru
-* **Резюме:** [hh.ru (Анвар — QA Engineer)](https://hh.ru)
+
