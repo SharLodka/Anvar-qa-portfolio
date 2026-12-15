@@ -1,10 +1,6 @@
 # QA Engineer Portfolio — Анвар
 
-![Python](https://shields.io)
-![Playwright](https://shields.io)
-![Pytest](https://shields.io)
-![PostgreSQL](https://shields.io)
-![Postman](https://shields.io)
+**Стек:** `Manual QA` · `Python` · `Playwright` · `Pytest` · `PostgreSQL / SQL` · `REST API` · `Postman` · `Chrome DevTools` · `Git`
 
 Привет! Я **QA Engineer** (Manual + базовый Automation на Python). В этом репозитории собраны примеры тестовой документации, UI-автотестов, SQL-запросов и API-проверок из моих проектных и pet-задач.
 
@@ -33,6 +29,6 @@
 
 ### Контакты
 
-* **Telegram:** [@SharLatan37]
-* **Email:** mr.99anvar@mail.ru
-
+* **Telegram:** `@SharLatan37`
+* **Email:** `mr.99anvar@mail.ru`
+* **Резюме на hh.ru:** `kazan.hh.ru/resume/b394f41aff0c85e30c0039ed1f5a5a67344437`
