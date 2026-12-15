@@ -32,4 +32,5 @@ Python API
 
 Контакты
 
-(Вставь сюда свои ссылки из старого README: Telegram, Email, hh.ru)
+• Telegram: @SharLatan37
+• Email: mr.99anvar@mail.ru
