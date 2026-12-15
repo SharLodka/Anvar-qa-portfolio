@@ -1,24 +1,35 @@
-Привет! Я QA Engineer с фокусом на ручное тестирование web-приложений. В этом репозитории я собираю примеры своих учебных и pet-проектов по тестированию.
+QA Engineer Portfolio — Анвар
 
-##      Что внутри
 
-- [Test Cases](./test-cases/web-app-login/test-cases-login.md) — сценарии проверки авторизации.
-- [Checklist](./checklists/web-app-login-checklist.md) — чек-лист проверки формы логина.
-- [Bug Report](./bug-reports/bug-report-login-error.md) — пример оформленного дефекта.
-- [API Testing Notes](./api-testing/api-testing-notes.md) — примеры API-проверок в Postman.
-- [SQL Queries](./sql/sql-queries.md) — SQL-запросы для проверки данных.
-- [Python Script](./python/api_request_example.py) — пример работы с REST API через `requests`.
 
-##     Инструменты
 
-- Manual Testing: Functional, Regression, Smoke
-- Документация: Test Cases, Checklists, Bug Reports
-- Инструменты: Chrome DevTools, Postman, Git/GitHub
-- Языки/технологии: SQL (базовый), Python (базовый), REST API, JSON, HTTP
 
-##     Контакты
+Привет! Я QA Engineer (Manual + базовый Automation на Python). В этом репозитории собраны примеры тестовой документации, UI-автотестов, SQL-запросов и API-проверок из моих проектных и pet-задач.
 
-- Email: mr.99anvar@mail.ru
-- Telegram: SharLodka
-- HH.ru: https://kazan.hh.ru/resume/b394f41aff0c85e30c0039ed1f5a5a67344437?hhtmFrom=main
+Коммерческий кейс (Продакшен)
 
+• POS & Inventory System (pos-inventory-qa) — тестирование и автоматизация системы кассового и складского учёта для розничного фермерского магазина:
+	• Тест-кейсы — проверки кассы, встроенных весов, складской разделки полутуши с усушкой и изоляции исторических чеков.
+	• UI-автотесты — сквозной E2E-сценарий на Python + Pytest + Playwright (создание товара → взвешивание → оплата картой → проверка чека).
+
+Артефакты тестирования и практика
+
+
+Раздел	Файл	Описание
+Test Cases
+	test-cases-login.md	Функциональные и негативные сценарии проверки авторизации
+Checklist
+	web-app-login-checklist.md	Чек-лист дымового и регрессионного тестирования формы входа
+Bug Report
+	bug-report-login-error.md	Оформленный дефект с шагами, фактическим и ожидаемым результатом
+API Testing
+	api-testing-notes.md	Тестирование REST API, проверка статус-кодов и JSON-ответов
+SQL
+	sql-queries.md	Выборка, фильтрация и проверка целостности данных в БД
+Python API
+	api_request_example.py	Базовая автоматизация HTTP-запросов на Python
+
+
+Контакты
+
+(Вставь сюда свои ссылки из старого README: Telegram, Email, hh.ru)
